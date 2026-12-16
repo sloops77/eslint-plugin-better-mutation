@@ -42,7 +42,7 @@
     "eslint-formatter-junit": "9.0.1",
     "eslint-plugin-eslint-plugin": "7.6.2",
     "eslint-plugin-n": "18.6.0",
-    "rimraf": "6.1.4",
+    "rimraf": "6.1.5",
     "typescript": "7.0.2",
     "xo": "5.0.1"
   },
